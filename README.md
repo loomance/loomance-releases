@@ -4,7 +4,7 @@
 
 Loomance is a desktop app that animates photos, illustrations and drawings using the Wan 2.2 video model running on ComfyUI. No cloud, no credits, no uploading your images anywhere — everything is generated on your PC.
 
-🌐 [loomance.app](https://loomance.app) · 🪟 [Microsoft Store](https://apps.microsoft.com/detail/9P7F2WWM8QS3) · ⬇️ [Latest release](https://github.com/loomance/loomance-releases/releases/latest)
+🌐 [loomance.app](https://loomance.app/) · 🪟 [Microsoft Store](https://apps.microsoft.com/detail/9P7F2WWM8QS3) · ⬇️ [Latest release](https://github.com/loomance/loomance-releases/releases/latest)
 
 ## Features
 
@@ -18,27 +18,25 @@ Loomance is a desktop app that animates photos, illustrations and drawings using
 
 | | |
 |---|---|
-| OS | Windows 10/11 (64-bit) or Linux (AppImage / .deb) |
-| GPU | NVIDIA, 12 GB VRAM recommended (8 GB works at lower resolution) |
-| RAM | 32 GB recommended |
-| Disk | ~40 GB free for models |
-| Internet | Required to launch the app and for the first-time model download |
+| **OS** | Windows 10/11 (64-bit) |
+| **GPU** | NVIDIA GeForce RTX with at least 8 GB VRAM (12 GB or more recommended) |
+| **RAM** | 16 GB minimum |
+| **Disk** | ~40 GB free for the engine and models |
+| **Internet** | Required for the first-time setup and model download |
 
 ## Download
 
 - **Windows:** [Microsoft Store](https://apps.microsoft.com/detail/9P7F2WWM8QS3) (recommended) or the `.exe` from [Releases](https://github.com/loomance/loomance-releases/releases/latest)
-- **Linux:** `.AppImage` or `.deb` from [Releases](https://github.com/loomance/loomance-releases/releases/latest)
 
 ## Pricing
 
-Loomance is free to use, supported by ads. An optional ad-free subscription is available at [loomance.app](https://loomance.app).
+Loomance is **completely free** — no ads, no watermark, no credits and no render limits.
+If you enjoy it, you can leave an optional one-time tip with the **☕ Support** button in the app or on [loomance.app](https://loomance.app/).
 
 ## About this repository
 
 This repository hosts Loomance release builds and is the place to report bugs and request features — please open an [Issue](https://github.com/loomance/loomance-releases/issues). The app source code is not public.
 
 Loomance is built on top of open-source projects: [ComfyUI](https://github.com/comfyanonymous/ComfyUI) and the [Wan 2.2](https://github.com/Wan-Video/Wan2.2) model.
-
----
 
 Made in Lithuania 🇱🇹 by HumansAI Studio
